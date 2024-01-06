@@ -1,0 +1,1 @@
+First download the shortcut, either by GitHub or this link: https://www.icloud.com/shortcuts/1985bb3010284541af2471b5f18acd9c
